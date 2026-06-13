@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Checkout | OrganicMart</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+.checkout-container { display: grid; grid-template-columns: 2fr 1fr; gap: 30px; margin-top: 20px; text-align: left; }
+.checkout-form-section, .order-summary-section { background: var(--bg-white); padding: 30px; border-radius: 15px; box-shadow: var(--box-shadow); }
+.form-group { margin-bottom: 20px; }
+.form-group label { display: block; margin-bottom: 8px; font-weight: 600; }
+.form-group input, .form-group select, .form-group textarea { width: 100%; padding: 12px; border: 1px solid #ddd; border-radius: 8px; background: var(--bg-light); color: var(--text-dark); outline: none; }
+.form-group input:focus, .form-group select:focus, .form-group textarea:focus { border-color: var(--primary-color); }
+.form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+.payment-methods { display: flex; flex-direction: column; gap: 15px; margin-top: 15px; }
+.payment-method { border: 1px solid #ddd; padding: 15px; border-radius: 8px; display: flex; align-items: center; cursor: pointer; transition: 0.3s; }
+.payment-method:hover { border-color: var(--primary-color); }
+.payment-method input { margin-right: 15px; }
+.payment-method i { font-size: 1.5rem; margin-left: auto; color: #555; }
+.summary-item { display: flex; justify-content: text-between; margin-bottom: 15px; padding-bottom: 15px; border-bottom: 1px solid #eee; }
+.summary-item > div:first-child { flex-grow: 1; }
+.summary-item > div:last-child { flex-shrink: 0; text-align: right; }
+.summary-item:last-child { border-bottom: none; }
+.summary-total { display: flex; justify-content: space-between; font-size: 1.3rem; font-weight: bold; color: var(--primary-color); margin-top: 20px; }
+@media (max-width: 768px) { 
+  .checkout-container { grid-template-columns: 1fr; } 
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+}
+</style>
+</head>
+<body>
+<div id="header-placeholder"></div>
+
+<section class="section-block bg-light">
+  <div class="container text-center">
+    <div class="section-title">
+        <h2><i class="fas fa-credit-card" style="color: var(--primary-color);"></i> Secure Checkout</h2>
+        <p>Complete your order securely.</p>
+    </div>
+    
+    <div id="checkout-page-container">
+        <!-- Loaded dynamically from app-html.js -->
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/products-data.js"></script>
+<script src="js/app-html.js"></script>
+</body>
+</html>

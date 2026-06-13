@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home | OrganicMart</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div id="header-placeholder"></div>
+
+<section class="hero fade-in">
+  <div class="hero-content">
+      <h1>Fresh • Natural • Organic</h1>
+      <p>Healthy Living Starts Here. Get the freshest farm produce delivered to your doorstep.</p>
+      <a href="products.html" class="btn btn-large"><i class="fas fa-leaf"></i> Shop Now</a>
+  </div>
+</section>
+
+<section class="features fade-in slide-up">
+  <div class="feature-box"><i class="fas fa-tractor fa-2x"></i><h3>Farm Fresh</h3><p>Directly from the farm</p></div>
+  <div class="feature-box"><i class="fas fa-seedling fa-2x"></i><h3>100% Organic</h3><p>No chemicals or pesticides</p></div>
+  <div class="feature-box"><i class="fas fa-truck-fast fa-2x"></i><h3>Fast Delivery</h3><p>Within 24 hours</p></div>
+  <div class="feature-box"><i class="fas fa-shield-halved fa-2x"></i><h3>Secure Checkout</h3><p>100% safe payments</p></div>
+</section>
+
+<section class="featured-products section-block bg-light">
+  <div class="container text-center">
+    <div class="section-title">
+        <h2>Featured Products</h2>
+        <p>Our top-rated organic goods.</p>
+    </div>
+    <div class="product-grid" id="featured-products-grid">
+      <!-- Loaded dynamically from app-html.js -->
+    </div>
+    <a href="products.html" class="btn btn-outline" style="margin-top: 30px; display: inline-block;">View All Products</a>
+  </div>
+</section>
+
+<section class="testimonials section-block text-center">
+  <div class="container">
+      <h2>What Our Customers Say</h2>
+      <div class="testimonial-container">
+          <div class="testimonial-card">
+              <p>"The best organic fruits I've ever tasted! Delivery is always on time."</p>
+              <h4>- Sarah J.</h4>
+          </div>
+          <div class="testimonial-card">
+              <p>"I love their cold-pressed oils. Truly pure and natural. Highly recommended!"</p>
+              <h4>- Michael T.</h4>
+          </div>
+          <div class="testimonial-card">
+              <p>"Great customer service and amazing quality. My go-to store for organic food."</p>
+              <h4>- Priya S.</h4>
+          </div>
+      </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/products-data.js"></script>
+<script src="js/app-html.js"></script>
+</body>
+</html>

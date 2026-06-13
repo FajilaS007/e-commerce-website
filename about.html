@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Us | OrganicMart</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+.about-section { padding: 60px 0; background: var(--bg-light); text-align: left; }
+.about-content { max-width: 800px; margin: 0 auto; background: var(--bg-white); padding: 40px; border-radius: 15px; box-shadow: var(--box-shadow); }
+.about-content h2 { color: var(--primary-color); margin-bottom: 20px; font-weight: 700; border-bottom: 2px solid rgba(40, 143, 78, 0.1); padding-bottom: 10px; }
+.about-content p { color: #666; line-height: 1.8; margin-bottom: 20px; font-size: 1.05rem; }
+.about-features { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-top: 30px; }
+.about-feature { display: flex; align-items: center; gap: 15px; background: var(--bg-light); padding: 15px; border-radius: 8px; }
+.about-feature i { color: var(--primary-color); font-size: 1.5rem; }
+.about-feature span { font-weight: 600; color: var(--text-dark); }
+@media (max-width: 768px) {
+    .about-features { grid-template-columns: 1fr; }
+    .about-content { padding: 30px 20px; }
+}
+</style>
+</head>
+<body>
+<div id="header-placeholder"></div>
+
+<section class="about-section">
+  <div class="container">
+      <div class="about-content">
+          <h2>Our Story</h2>
+          <p>Founded in 2026, OrganicMart was built on a simple promise: to make healthy, chemical-free food accessible to everyone. We work directly with certified organic farmers across the region to ensure that only the freshest, most nutrient-dense produce reaches your table.</p>
+          
+          <h2>Our Philosophy</h2>
+          <p>We believe that healthy living starts with the soil. By promoting organic agriculture, we protect biodiversity, nurture local farming communities, and support a sustainable environment. No synthetic pesticides, no artificial colors, and no hidden preservatives—just pure, natural goodness as nature intended.</p>
+          
+          <div class="about-features">
+              <div class="about-feature">
+                  <i class="fas fa-hand-holding-heart"></i>
+                  <span>100% Certified Organic</span>
+              </div>
+              <div class="about-feature">
+                  <i class="fas fa-leaf"></i>
+                  <span>Sourced Directly from Farms</span>
+              </div>
+              <div class="about-feature">
+                  <i class="fas fa-truck"></i>
+                  <span>Eco-Friendly Packaging</span>
+              </div>
+              <div class="about-feature">
+                  <i class="fas fa-smile"></i>
+                  <span>100% Satisfaction Guarantee</span>
+              </div>
+          </div>
+      </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/products-data.js"></script>
+<script src="js/app-html.js"></script>
+</body>
+</html>

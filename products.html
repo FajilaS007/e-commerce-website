@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Products | OrganicMart</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+<div id="header-placeholder"></div>
+
+<section class="products section-block">
+  <div class="container">
+    <div class="section-title text-center">
+        <h2>Our Products</h2>
+        <p>Fresh from the farm to your table.</p>
+    </div>
+
+    <div class="filter-bar">
+      <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input type="text" id="search-input" placeholder="Search for products...">
+      </div>
+      <div class="category-select">
+          <select id="category-filter">
+              <!-- Loaded dynamically from app-html.js -->
+          </select>
+      </div>
+    </div>
+
+    <!-- Product Grid for AJAX / Static JS -->
+    <div class="product-grid" id="ajax-product-grid">
+        <!-- Products loaded via JS -->
+    </div>
+  </div>
+</section>
+
+<div id="footer-placeholder"></div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="js/products-data.js"></script>
+<script src="js/app-html.js"></script>
+</body>
+</html>
